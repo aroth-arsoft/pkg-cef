@@ -13,3 +13,9 @@
 /cef_install.cmake
 /cef_paths.gypi
 /cef_paths2.gypi
+/bazel/
+/BUILD.bazel
+/Doxyfile
+/MODULE.bazel
+/README.md
+/WORKSPACE

@@ -1,4 +1,4 @@
-Source: cef87
+Source: cef131
 Section: libs
 Priority: optional
 Maintainer: Andreas Roth <aroth@arsoft-online.com>
@@ -34,10 +34,10 @@ Build-Depends: debhelper (>= 10), cmake, patchelf,
 Standards-Version: 4.1.2
 Homepage: https://bitbucket.org/chromiumembedded/cef/
 
-Package: libcef87
+Package: libcef131
 Architecture: amd64
-Depends: ${shlibs:Depends}, ${misc:Depends}, libcef87-data
-Conflicts: libcef87d
+Depends: ${shlibs:Depends}, ${misc:Depends}, libcef131-data
+Conflicts: libcef131d
 Provides: libcef-abi-${cef:ABI}
 Description: Chromium Embedded Framework
  Chromium Embedded Framework allows third-party applications to embed
@@ -49,10 +49,10 @@ Description: Chromium Embedded Framework
  .
  This package contains the shared library.
 
-Package: libcef87d
+Package: libcef131d
 Architecture: amd64
-Depends: ${shlibs:Depends}, ${misc:Depends}, libcef87-data
-Conflicts: libcef87
+Depends: ${shlibs:Depends}, ${misc:Depends}, libcef131-data
+Conflicts: libcef131
 Provides: libcef-abi-${cef:ABI}
 Description: Chromium Embedded Framework - debug version
  Chromium Embedded Framework allows third-party applications to embed
@@ -64,7 +64,7 @@ Description: Chromium Embedded Framework - debug version
  .
  This package contains the shared library.
 
-Package: libcef87-data
+Package: libcef131-data
 Architecture: amd64
 Depends: ${shlibs:Depends}, ${misc:Depends}
 Description: Chromium Embedded Framework resource files
@@ -77,10 +77,10 @@ Description: Chromium Embedded Framework resource files
  .
  This package contains the resource and data files for the library.
 
-Package: libcef87-dev
+Package: libcef131-dev
 Architecture: amd64
 Depends: ${shlibs:Depends}, ${misc:Depends},
- libcef87 (= ${binary:Version}) | libcef87d (= ${binary:Version})
+ libcef131 (= ${binary:Version}) | libcef131d (= ${binary:Version})
 Description: Chromium Embedded Framework - development files
  Chromium Embedded Framework allows third-party applications to embed
  the Chromium web browser. CEF insulates the user from the underlying Chromium
